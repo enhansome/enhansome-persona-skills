@@ -21,7 +21,7 @@
                 "open_issues": 75,
                 "owner": "titanwings",
                 "repo": "distilly",
-                "stars": 26918,
+                "stars": 26940,
                 "topics": [
                   "agent-skills",
                   "agentic-ai",
@@ -62,7 +62,7 @@
                 "open_issues": 11,
                 "owner": "kokiainet",
                 "repo": "anti-distill",
-                "stars": 2496,
+                "stars": 2497,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:33:13.383Z"
@@ -182,7 +182,7 @@
                 "open_issues": 21,
                 "owner": "therealXiaomanChu",
                 "repo": "ex-skill",
-                "stars": 6649,
+                "stars": 6665,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:33:13.383Z"
@@ -203,7 +203,7 @@
                 "open_issues": 4,
                 "owner": "xiaoheizi8",
                 "repo": "crush-skills",
-                "stars": 378,
+                "stars": 377,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:33:13.383Z"
@@ -370,7 +370,7 @@
                 "open_issues": 22,
                 "owner": "notdog1998",
                 "repo": "yourself-skill",
-                "stars": 3550,
+                "stars": 3552,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:33:13.383Z"
@@ -391,7 +391,7 @@
                 "open_issues": 8,
                 "owner": "agenmod",
                 "repo": "immortal-skill",
-                "stars": 1164,
+                "stars": 1165,
                 "topics": [
                   "agent-skills",
                   "ai-agent",
@@ -556,7 +556,7 @@
                 "open_issues": 0,
                 "owner": "alchaincyf",
                 "repo": "elon-musk-skill",
-                "stars": 588,
+                "stars": 587,
                 "topics": [
                   "agent-skills",
                   "claude-code",
@@ -638,7 +638,7 @@
                 "open_issues": 0,
                 "owner": "alchaincyf",
                 "repo": "feynman-skill",
-                "stars": 325,
+                "stars": 326,
                 "topics": [
                   "agent-skills",
                   "claude-code",
@@ -782,7 +782,7 @@
                 "open_issues": 0,
                 "owner": "alchaincyf",
                 "repo": "zhang-yiming-skill",
-                "stars": 185,
+                "stars": 184,
                 "topics": [
                   "agent-skills",
                   "bytedance",
@@ -913,7 +913,7 @@
                 "open_issues": 0,
                 "owner": "KKKKhazix",
                 "repo": "khazix-skills",
-                "stars": 22650,
+                "stars": 22678,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -944,7 +944,7 @@
                 "open_issues": 0,
                 "owner": "alchaincyf",
                 "repo": "zhangxuefeng-skill",
-                "stars": 10837,
+                "stars": 10841,
                 "topics": [
                   "agent-skills",
                   "career-planning",
@@ -986,7 +986,7 @@
                 "open_issues": 19,
                 "owner": "hotcoffeeshake",
                 "repo": "tong-jincheng-skill",
-                "stars": 3013,
+                "stars": 3016,
                 "topics": [
                   "ai-wingman",
                   "claude-code",
@@ -1049,7 +1049,7 @@
                 "open_issues": 9,
                 "owner": "Janlaywss",
                 "repo": "hu-chenfeng-skill",
-                "stars": 248,
+                "stars": 249,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:33:13.383Z"
@@ -1087,7 +1087,7 @@
                 "id": 1247940076,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T21:34:42Z",
+                "last_commit": "2026-11-28T20:30:02Z",
                 "open_issues": 0,
                 "owner": "ChouChiu",
                 "repo": "heya-skill",
@@ -1251,7 +1251,7 @@
                 "open_issues": 14,
                 "owner": "jinchenma94",
                 "repo": "bazi-skill",
-                "stars": 4301,
+                "stars": 4304,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:33:13.383Z"
@@ -1314,7 +1314,7 @@
                 "open_issues": 7,
                 "owner": "xr843",
                 "repo": "Master-skill",
-                "stars": 607,
+                "stars": 608,
                 "topics": [
                   "agent-skills",
                   "ai-persona",
@@ -1379,7 +1379,7 @@
                 "open_issues": 0,
                 "owner": "dull-bird",
                 "repo": "diamond-sutra-skill",
-                "stars": 15,
+                "stars": 16,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:33:13.383Z"
@@ -1519,7 +1519,7 @@
                 "open_issues": 1,
                 "owner": "alchaincyf",
                 "repo": "nuwa-skill",
-                "stars": 39253,
+                "stars": 39318,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -1561,7 +1561,7 @@
                 "open_issues": 52,
                 "owner": "op7418",
                 "repo": "guizang-ppt-skill",
-                "stars": 30554,
+                "stars": 30608,
                 "topics": [
                   "ai-agent",
                   "claude-code",
@@ -1590,11 +1590,11 @@
                 "id": 1204004374,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T15:27:09Z",
+                "last_commit": "2026-11-29T03:59:18Z",
                 "open_issues": 21,
                 "owner": "handsomestWei",
                 "repo": "patent-disclosure-skill",
-                "stars": 13916,
+                "stars": 13926,
                 "topics": [
                   "chinese",
                   "disclosure",
@@ -1621,7 +1621,7 @@
                 "open_issues": 21,
                 "owner": "kangarooking",
                 "repo": "cangjie-skill",
-                "stars": 13414,
+                "stars": 13436,
                 "topics": [
                   "agent-workflows",
                   "ai-skills",
@@ -1651,7 +1651,7 @@
                 "open_issues": 0,
                 "owner": "alchaincyf",
                 "repo": "darwin-skill",
-                "stars": 7086,
+                "stars": 7100,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -1687,7 +1687,7 @@
                 "open_issues": 0,
                 "owner": "KKKKhazix",
                 "repo": "human-writing",
-                "stars": 4790,
+                "stars": 4804,
                 "topics": [
                   "agent-skills",
                   "chinese-writing",
@@ -1713,7 +1713,7 @@
                 "open_issues": 5,
                 "owner": "nowork-studio",
                 "repo": "notfair-plugin",
-                "stars": 4331,
+                "stars": 4340,
                 "topics": [
                   "agents",
                   "claude-code-plugin",
@@ -1787,7 +1787,7 @@
                 "open_issues": 3,
                 "owner": "otter1101",
                 "repo": "blogger-distiller",
-                "stars": 808,
+                "stars": 810,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:33:13.383Z"
@@ -1808,7 +1808,7 @@
                 "open_issues": 0,
                 "owner": "kangarooking",
                 "repo": "director-skills",
-                "stars": 315,
+                "stars": 316,
                 "topics": [
                   "agent-skills",
                   "ai-video",
@@ -2085,7 +2085,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:28:51.716Z",
+    "last_updated": "2026-11-29T20:48:24.935Z",
     "original_repository_info": {
       "archived": false,
       "description": "同事.skill、老板.skill、前任.skill、自己.skill、永生.skill、女娲.skill……  ",
